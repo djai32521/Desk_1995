@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>95년의 컴퓨터 — 창과 창을 겹쳐 읽는 추리 게임</title>
+<meta name="description" content="창고에서 나온 가상의 옛 컴퓨터 '모람 95' 안을 뒤져, 주인이 남긴 약속 하나를 찾아내는 무료 추리 게임. 비치는 창을 겹치고, 찢긴 장부를 맞대고, 창 폭을 바꾸면 글이 나타납니다. 설치와 API 키 없이 PC와 휴대폰에서 됩니다.">
+<link rel="canonical" href="https://djai32521.github.io/Desk_1995/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="95년의 컴퓨터 — 창을 겹치면 약속이 읽힌다">
+<meta property="og:description" content="따로 보면 잡음뿐인 창 두 개. 겹치면 글이 됩니다. 옛 컴퓨터 속 약속을 찾는 추리 게임, 설치 없이 바로.">
+<meta property="og:url" content="https://djai32521.github.io/Desk_1995/">
+<meta property="og:image" content="https://djai32521.github.io/Desk_1995/og.png">
+<meta name="theme-color" content="#2b1f38">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%232b1f38' d='M1 3h14v10H1z'/><path fill='%23efe6d2' d='M2 4h7v6H2z'/><path fill='%23e0a62b' fill-opacity='.85' d='M6 6h8v6H6z'/><path fill='%232b1f38' d='M7 8h2v2H7z'/></svg>">
+<link rel="preload" href="font/Galmuri11.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="home">
+  <nav id="opts"><span id="dem" hidden data-i="dem"></span><button id="bSnd"></button><button id="bCalm"></button><button id="bKey" data-i="key"></button><button id="bLang" data-i="lang"></button></nav>
+  <div class="room">
+    <div class="crt"><div class="glass"><canvas id="glass"></canvas><div class="off"><h1 data-i="app">95년의 컴퓨터</h1><p data-i="tag"></p></div></div><div class="chin"><span class="mk">MORAM 95</span><i class="slot"></i><button id="power"><i></i><span></span></button></div><div class="tag" id="tag"></div></div>
+    <div class="base"><button id="fresh" hidden data-i="fresh"></button></div>
+  </div>
+  <section class="how"><h2 data-i="howT"></h2><ol><li data-i="how1"></li><li data-i="how2"></li><li data-i="how3"></li></ol><p data-i="how4"></p><p class="keys" data-i="keys"></p><h2 data-i="aiT"></h2><p data-i="aiD"></p></section>
+  <aside id="ad-slot" hidden></aside>
+  <footer><span data-i="foot"></span> <a href="https://github.com/djai32521/Desk_1995" target="_blank" rel="noopener">GitHub</a></footer>
+</main>
+<section id="play" hidden>
+  <div id="desk"><canvas id="paper"></canvas><div id="icons" role="group"></div><canvas id="sav"></canvas><div id="stick"></div><div id="wins"></div></div>
+  <button id="blink"><canvas id="bl"></canvas><b id="blN" hidden></b></button>
+  <div id="say" role="status" aria-live="polite"></div>
+  <div id="shelf"><div id="spines" role="group"></div><div id="tools"><button data-t="undo"></button><button data-t="pair"></button><button data-t="bare"></button><button data-t="leave"></button></div></div>
+  <div id="boot" hidden></div>
+</section>
+<dialog id="kDlg"><form method="dialog"><h3 data-i="keyT"></h3><p data-i="keyD"></p><label>API Key<input id="kIn" type="password" autocomplete="off"></label><label><span data-i="model"></span><select id="kSel"><option value="gemini-4-neon" data-i="mNeon"></option><option value="gemini-4-carbon" data-i="mCarbon"></option><option value="gemini-helium" data-i="mHelium"></option><option value="custom" data-i="mCustom"></option></select></label><input id="kMod" placeholder="gemini-…" aria-label="model" hidden><div class="row"><button value="no" data-i="close"></button><button id="kOk" value="ok" class="hot" data-i="save"></button></div></form></dialog>
+<dialog id="fDlg"><form method="dialog"><p data-i="freshQ"></p><div class="row"><button value="no" data-i="no"></button><button value="ok" class="hot" data-i="yes"></button></div></form></dialog>
+<noscript>이 게임은 자바스크립트가 필요합니다. JavaScript is required.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
